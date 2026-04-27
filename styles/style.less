@@ -1,0 +1,337 @@
+@main-color: rgb(185, 145, 80);
+@second-color: rgb(255, 175, 24);
+@third-color: rgb(56, 36, 0);
+
+.white-box() {
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 3px 13px 1px rgba(152, 152, 152, 0.2);
+  padding: 16px 0 15px 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: Muller;
+  src: url("../fonts/MullerRegular.otf");
+}
+
+@font-face {
+  font-family: MullerBold;
+  src: url("../fonts/MullerBold.otf");
+}
+
+@font-face {
+  font-family: MullerExtraBold;
+  src: url("../fonts/MullerExtraBold.otf");
+}
+
+body {
+  font-family: Muller, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: rgb(255, 255, 255);
+}
+
+.header {
+  .white-box();
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+#no-touch {
+  color: white;
+}
+
+.menu {
+  ul {
+    list-style: none;
+    display: flex;
+    width: 489px;
+    justify-content: space-between;
+    .menu-item {
+      a {
+        text-decoration: none;
+        font-size: 16px;
+        color: rgb(164, 107, 0);
+        line-height: 1;
+      }
+    }
+  }
+}
+
+.main {
+  margin: 132px 0 81px 0;
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .main-info {
+      max-width: 622px;
+      h1 {
+        font-size: 45px;
+        font-family: MullerExtraBold, sans-serif;
+        line-height: 1.222;
+      }
+      .main-advantages {
+        margin-top: 13px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        .advantage {
+          max-width: 306px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 47px;
+          .advantage-text {
+            margin-left: 16px;
+            .advantage-title {
+              font-size: 16px;
+              font-family: MullerExtraBold, sans-serif;
+              color: @second-color;
+              text-transform: uppercase;
+              margin-bottom: 10px;
+            }
+            .advantage-description {
+              font-size: 16px;
+              color: @main-color;
+              line-height: 1;
+            }
+          }
+        }
+      }
+      .main-action {
+        margin-top: 60px;
+      }
+    }
+  }
+}
+
+.double-title {
+  color: @main-color;
+  span {
+    color: #ffaf18;
+  }
+}
+
+.btn {
+  background-color: @second-color;
+  width: 224px;
+  height: 60px;
+  cursor: pointer;
+  outline: none;
+  border: 0;
+  padding: 22px;
+  box-sizing: border-box;
+  font-size: 16px;
+  font-family: MullerBold, sans-serif;
+  color: @second-color;
+  text-decoration: none;
+  text-align: center;
+  &:hover {
+    background: rgb(191, 131, 17);;
+  }
+}
+
+.products {
+  padding: 80px 0 120px 0;
+  .products-title {
+    font-size: 35px;
+    font-family: MullerBold, sans-serif;
+    color: rgb(189, 152, 92);
+    text-align: center;
+  }
+  .products-items {
+    display: flex;
+    margin-top: 35px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    .product {
+      width: 282px;
+      background-color: rgb(255, 255, 255);
+      box-shadow: 0 3px 13px 1px rgba(152, 152, 152, 0.2);
+      text-align: center;
+      padding: 15px 20px;
+      box-sizing: border-box;
+      margin-top: 24px;
+      &:hover {
+        .product-image {
+          transform: scale(1.1);
+        }
+      }
+      .product-image {
+        height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .product-title {
+        font-size: 18px;
+        font-family: MullerBold, sans-serif;
+        color: @second-color;
+      }
+      .product-text {
+        font-size: 14px;
+        color: rgb(24, 26, 26);
+        line-height: 1.286;
+        height: 49px;
+        margin: 14px 0 15px 0;
+      }
+      .product-action .btn {
+        width: 242px;
+        height: 50px;
+        padding: 17px;
+      }
+    }
+  }
+}
+
+.order {
+  padding: 120px 0 115px 0;
+  overflow: hidden;
+  .container {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    .order-text {
+      max-width: 384px;
+      .order-text-title {
+        font-size: 35px;
+        font-family: MullerExtraBold, sans-serif;
+        margin-bottom: 65px;
+      }
+      .order-text-message {
+        font-size: 16px;
+        color: @main-color;
+        line-height: 1.5;
+      }
+    }
+    .order-form {
+      margin-left: 122px;
+      max-width: 330px;
+    }
+    .order-image {
+      width: 282px;
+      position: relative;
+      margin-left: 78px;
+      img {
+        position: absolute;
+        bottom: -35px;
+        left: 0;
+      }
+    }
+  }
+  .btn {
+    width: 330px;
+    height: 60px;
+  }
+}
+
+.order-input {
+  border: 1px solid @main-color;
+  background-color: rgb(255, 255, 255);
+  width: 330px;
+  font-size: 18px;
+  color: rgb(119, 94, 49);
+  padding: 23px 22px 24px 22px;
+  margin-bottom: 24px;
+  box-sizing: border-box;
+  height: 60px;
+  outline: none;
+  &::placeholder {
+    color: rgb(203, 168, 110);
+  }
+}
+
+.footer {
+  .white-box();
+  .container {
+    display: flex;
+    align-items: center;
+    .rights {
+      font-size: 12px;
+      color: rgb(186, 179, 179);
+      margin-left: 358px;
+    }
+  }
+}
+
+.burger {
+  display: none;
+}
+
+.close {
+  display: none;
+}
+
+.white-popup {
+  position: relative;
+  background: #FFF;
+  padding: 20px;
+  width: auto;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.parallax-window {
+  min-height: 600px;
+  background: transparent;
+}
+
+.cookie {
+  position: fixed;
+  bottom: 30px;
+  left: 20px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 330px;
+  display: none;
+  .cookie-title {
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    font-size: 20px;
+    font-family: MullerBold, sans-serif;
+    .span {
+      font-size: 50px;
+    }
+    .cookie-accept {
+      cursor: pointer;
+    }
+  }
+  .cookie-text {
+    font-size: 16px;
+    line-height: 20px;
+    margin-top: 10px;
+  }
+  .cookie-button button {
+    background-color: #ffaf18;
+    height: 60px;
+    cursor: pointer;
+    outline: none;
+    border: 0;
+    padding: 22px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: MullerBold, sans-serif;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+      margin-top: 10px;
+      width: 100%;
+  }
+}
+
+
+
+@import "adaptive";

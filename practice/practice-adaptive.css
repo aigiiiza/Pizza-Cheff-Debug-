@@ -1,0 +1,93 @@
+/*задание 1*/
+/* 425-767 */
+/*@media screen and (max-width: 767px) {*/
+/*    .menu ul {*/
+/*        flex-direction: column;*/
+/*        align-items: center;*/
+/*    }*/
+/*}*/
+
+
+/*задание 3*/
+/*@media (max-width: 650px) {*/
+/**/
+/*    th {*/
+/*        display: none;*/
+/*    }*/
+/*    tr {*/
+/*        display: flex;*/
+/*        flex-direction: column;*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+/*    td {*/
+/*        display: flex;*/
+/*        align-items: center;*/
+/*    }*/
+/*    tr td:first-child {*/
+/*        background-color: #8c8787;*/
+/*    }*/
+/*    td span {*/
+/*        display: inline-flex;*/
+/*        font-weight: bold;*/
+/*        margin-right: 10px;*/
+/*    }*/
+/*}*/
+/*@media (max-width: 450px) {*/
+/*    tr {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+/**/
+/*    td {*/
+/*        flex-direction: column;*/
+/*    }*/
+/**/
+/*    td span {*/
+/*        font-weight: bold;*/
+/*        margin-right: 0;*/
+/*        margin-bottom: 5px;*/
+/*    }*/
+/*}*/
+
+
+/*задание 4*/
+/*@media screen and (max-width: 500px) {*/
+/*    .menu {*/
+/*        display: none;*/
+/*        width: 100%;*/
+/*    }*/
+/*    .menu ul {*/
+/*        flex-direction: column;*/
+/*        align-items: center;*/
+/*    }*/
+/*    .menu ul li:not(:last-child) {*/
+/*        margin-right: 0;*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+/*    .nav-toggle-label {*/
+/*        display: block;*/
+/**/
+/*    }*/
+/*    .nav-toggle-label:hover {*/
+/*        cursor: pointer;*/
+/*    }*/
+/*    чтобы при нажатии на кнопку появлялось или исчезало меню используется псевдокласс «:checked».*/
+    /*.nav-toggle:checked + .menu {*/
+    /*    display: block;*/
+    /*}*/
+/*}*/
+
+
+/*задание 5*/
+@media screen and (max-width: 410px) {
+    .item {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+        align-items: center;
+    }
+    .item-info {
+        width: 100%;
+        gap: 15px;
+    }
+}
